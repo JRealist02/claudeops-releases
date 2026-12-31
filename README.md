@@ -1,3 +1,3 @@
 # ClaudeOps Releases
 
-Download the latest ClaudeOps desktop app from the [Releases](https://github.com/JRealist02/claudeops-releases/releases) page.
+Open **Releases** on this repository’s home page and select the latest release. Under **Assets**, download the universal `.dmg` for macOS or the setup `.exe` for Windows.
